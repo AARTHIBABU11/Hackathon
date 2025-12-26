@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Deep Fake & Misinformation Detector</title>
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <div class="container">
+    <h1>Deep Fake & Misinformation Detector</h1>
+    <p class="subtitle">
+      Upload content or paste text to check for potential deep fake or misinformation.
+    </p>
+
+    <!-- Text Input -->
+    <textarea id="inputText" placeholder="Paste news content or description here..."></textarea>
+
+    <!-- File Upload -->
+    <input type="file" id="fileInput">
+
+    <button onclick="analyzeContent()">Analyze Content</button>
+
+    <!-- Result -->
+    <div id="resultBox"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
